@@ -1,0 +1,7 @@
+# the competition data is not shared
+data/*.csv
+submission.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
