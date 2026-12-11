@@ -6,7 +6,7 @@ Each row is one machine inspection: 23 sensor readings and the machine type. The
 The twist: the 3,600 training rows come from 18 factories, and the test rows come from 12 **other** factories.
 The model has to work in places it has never seen.
 
-**Result:** ROC AUC from 0.651 (Naive Bayes baseline) to 0.7465 in validation and **0.744 on the public leaderboard**, 2nd place at the time of my last submission. Only scikit-learn.
+**Result:** ROC AUC from 0.651 (Naive Bayes baseline) to 0.7465 in validation and **0.744 on the public leaderboard**. Only scikit-learn.
 
 ![Validation score of each step](figures/progress.png)
 
